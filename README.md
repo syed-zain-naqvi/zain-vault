@@ -1,16 +1,49 @@
-# React + Vite
+# Zain Vault
+🌟 Alhamdulillah! Excited to share my Smart Task Management Platform.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Zain Vault is a modern productivity web app built with React + Vite. It helps users organize daily tasks with priorities, track progress, and manage workflow in a clean and intuitive interface.
 
-Currently, two official plugins are available:
+This project demonstrates my skills in React development, component architecture, state management, and localStorage handling.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+InshAllah, I will continue building more advanced SaaS-level applications and improving my development journey.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+⚠️ NOTICE  
+This project is for viewing and portfolio purposes only.  
+Do not copy, modify, deploy, or sell this code without explicit permission from Syed Zain Naqvi.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Features
+- User authentication (localStorage-based)
+- Task creation with priority levels
+- Mark tasks as complete/incomplete
+- Edit and delete tasks
+- Smart dashboard with progress tracking
+- Live statistics (total, completed, pending)
+- Dynamic greeting system (morning/afternoon/evening)
+- Sidebar navigation system
+- Dark / Light mode support
+- Responsive UI for all devices
+- Data persistence using localStorage
+
+---
+
+## 🛠️ Tech Stack
+React | Vite | JavaScript | CSS | LocalStorage
+
+---
+
+## 🌐 Live Demo
+https://zain-vault.vercel.app
+
+---
+
+## 💻 GitHub Repository
+https://github.com/syed-zain-naqvi/zain-vault
+
+---
+
+## 📄 License
+This project is protected. See LICENSE file for details.
